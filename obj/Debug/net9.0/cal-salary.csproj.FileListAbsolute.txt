@@ -1,0 +1,15 @@
+D:\Asp.net Issam\Module one\project1\cal-salary\bin\Debug\net9.0\cal-salary.exe
+D:\Asp.net Issam\Module one\project1\cal-salary\bin\Debug\net9.0\cal-salary.deps.json
+D:\Asp.net Issam\Module one\project1\cal-salary\bin\Debug\net9.0\cal-salary.runtimeconfig.json
+D:\Asp.net Issam\Module one\project1\cal-salary\bin\Debug\net9.0\cal-salary.dll
+D:\Asp.net Issam\Module one\project1\cal-salary\bin\Debug\net9.0\cal-salary.pdb
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.AssemblyInfoInputs.cache
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.AssemblyInfo.cs
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.csproj.CoreCompileInputs.cache
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.sourcelink.json
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.dll
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\refint\cal-salary.dll
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.pdb
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\cal-salary.genruntimeconfig.cache
+D:\Asp.net Issam\Module one\project1\cal-salary\obj\Debug\net9.0\ref\cal-salary.dll
