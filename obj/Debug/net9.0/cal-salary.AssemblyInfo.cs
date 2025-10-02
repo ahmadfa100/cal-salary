@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("cal-salary")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c03f7508f070bf2859520c3fdb6801a4bf5b094")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a494fa29e23758af8d48c82949673a78e50cdce2")]
 [assembly: System.Reflection.AssemblyProductAttribute("cal-salary")]
 [assembly: System.Reflection.AssemblyTitleAttribute("cal-salary")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
